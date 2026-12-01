@@ -1,0 +1,41 @@
+{
+  "source": "Scryfall default_cards bulk data",
+  "createdAt": "2026-11-30T23:41:08.304Z",
+  "filteredOut": [
+    "digital-only",
+    "playtest"
+  ],
+  "rarityCounts": {
+    "common": 35817,
+    "uncommon": 24913,
+    "rare": 39163,
+    "mythic": 9760,
+    "special": 391
+  },
+  "tiers": {
+    "common": {
+      "cards": 35817,
+      "compressedBytes": 27233134,
+      "cumulativeCards": 35817,
+      "cumulativeCompressedBytes": 27233134
+    },
+    "uncommon": {
+      "cards": 24913,
+      "compressedBytes": 15218257,
+      "cumulativeCards": 60730,
+      "cumulativeCompressedBytes": 42451391
+    },
+    "rare": {
+      "cards": 39163,
+      "compressedBytes": 24769563,
+      "cumulativeCards": 99893,
+      "cumulativeCompressedBytes": 67220954
+    },
+    "mythic": {
+      "cards": 10151,
+      "compressedBytes": 6922747,
+      "cumulativeCards": 110044,
+      "cumulativeCompressedBytes": 74143701
+    }
+  }
+}
